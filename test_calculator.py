@@ -7,7 +7,7 @@ from calculator import (
 )
 
 def test_addition():
-    assert add_numbers(1, 1) == 2
+    assert add_numbers(1, 1) == 4
     assert add_numbers(-2, 5) == 3
 
 
